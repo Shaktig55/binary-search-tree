@@ -1,5 +1,6 @@
 #pragma once
 #include "Node.hpp"
+#include <iostream>
 class Tree
 {
     Node *root;
@@ -18,6 +19,13 @@ class Tree
             return;
         }
     }
+    void printInOrder(Node*& root){
+        if(!root) return;
+
+        printInOrder(root->left);
+        std::cout<<root->data<<" ";
+        printInOrder(root->right);
+    }
 
 public:
     Tree() : root(nullptr) {}
@@ -27,4 +35,5 @@ public:
     void push(int value){
         addNode(this->root, value);
     }
+    
 };
