@@ -1,7 +1,7 @@
 #pragma once
 
 class Node {
-
+    friend class Tree;
     int data;
     Node* left;
     Node* right;
@@ -23,9 +23,6 @@ public:
             return this->data;
         }
         Node* getLeft(){
-            return this->left;
-        }
-        Node* getRight(){
-            return this->right;
+            
         }
 };
