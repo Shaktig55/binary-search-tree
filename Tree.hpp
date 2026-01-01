@@ -24,4 +24,7 @@ public:
     Tree(int data){
         root = new Node(data);
     }
+    void push(int value){
+        addNode(this->root, value);
+    }
 };
