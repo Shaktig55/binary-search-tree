@@ -35,5 +35,9 @@ public:
     void push(int value){
         addNode(this->root, value);
     }
+
+    void printInOrder(){
+        printInOrder(this->root);
+    }
     
 };
