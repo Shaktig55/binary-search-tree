@@ -26,7 +26,12 @@ class Tree
         std::cout<<root->data<<" ";
         printInOrder(root->right);
     }
-
+    void printPreOrder(Node*& root){
+        if(!root)return;
+        std::cout<<root->data<<" ";
+        printPreOrder(root->left);
+        printPreOrder(root->right);
+    }
 public:
     Tree() : root(nullptr) {}
     Tree(int data){
@@ -40,4 +45,5 @@ public:
         printInOrder(this->root);
     }
     
+
 };
