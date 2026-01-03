@@ -44,6 +44,8 @@ public:
     void printInOrder(){
         printInOrder(this->root);
     }
-    
+    void printPreOrder(){
+        printPreOrder(this->root);
+    }
 
 };
